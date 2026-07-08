@@ -1,0 +1,14 @@
+path: d:/Projects/AI based shelf inventory management/data
+train: train/images
+val: valid/images
+test: valid/images  # test images are optional, pointing to valid to be safe if absent
+
+nc: 10
+names: ['Bournvita', 'Mysore Sandal Soap', 'Nescafe_Classic_Coffee', 'Nivea Body Lotion', 'Nivea_Soft_Moisturising_cream', 'Parachute coconut Oil', 'Patanjali Dant Kanti', 'Society_TeaPowder_plain', 'Tresemme_Hairfall_Defense_conditioner', 'Tresemme_Hairfall_Defense_shampoo']
+
+roboflow:
+  workspace: agentsk47
+  project: indian-grocery-object-detection-mfsnx
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/agentsk47/indian-grocery-object-detection-mfsnx/dataset/1

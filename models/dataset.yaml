@@ -1,0 +1,19 @@
+path: datasets/shelf_inventory
+train: images/train
+val: images/val
+test: images/test
+
+nc: 12
+names:
+  0: coca_cola_500ml
+  1: pepsi_500ml
+  2: lays_classic
+  3: britannia_biscuits
+  4: amul_butter_500g
+  5: parle_g
+  6: maggi_noodles
+  7: horlicks_500g
+  8: dettol_soap
+  9: colgate_200g
+  10: surf_excel_1kg
+  11: lifebuoy_soap

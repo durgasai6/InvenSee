@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets
+pydantic
+ultralytics
+opencv-python
+scikit-learn
+lapx
+pymongo
